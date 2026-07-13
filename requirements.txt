@@ -1,0 +1,2 @@
+# Runtime dependencies for this project.
+requests>=2.32.0

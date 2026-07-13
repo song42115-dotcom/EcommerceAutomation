@@ -1,0 +1,10 @@
+{
+  "sales_statuses": ["已完成"],
+  "refund_statuses": ["退款中", "已退款"],
+  "excluded_statuses": ["待付款", "已取消"],
+  "risk_rules": {
+    "min_sales": 1000,
+    "max_refund_rate": 0.2,
+    "max_cancel_rate": 0.1
+  }
+}

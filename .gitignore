@@ -1,0 +1,53 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment and secrets
+.env
+.env.*
+*.secret
+secrets/
+config/secrets.json
+
+# Local configuration overrides
+config/local.json
+config/*.local.json
+
+# Logs and runtime output
+logs/*
+reports/*
+
+# Data files
+data/raw/*
+data/processed/*
+
+# Databases and exports
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+config/ai_config.json

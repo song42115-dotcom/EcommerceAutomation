@@ -1,0 +1,15 @@
+{
+  "app": {
+    "name": "EcommerceAutomation",
+    "environment": "development"
+  },
+  "logging": {
+    "level": "INFO",
+    "directory": "logs"
+  },
+  "paths": {
+    "raw_data": "data/raw",
+    "processed_data": "data/processed",
+    "reports": "reports"
+  }
+}
